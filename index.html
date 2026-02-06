@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Rose Day ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(#ffe6eb, #fff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Arial', sans-serif;
+      overflow: hidden;
+    }
+
+    .scene {
+      text-align: center;
+      position: relative;
+    }
+
+    h1 {
+      color: #ff4d6d;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #333;
+      font-weight: normal;
+    }
+
+    .characters {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 30px;
+      gap: 80px;
+      position: relative;
+    }
+
+    .girl, .boy {
+      width: 120px;
+      height: 180px;
+      border-radius: 20px;
+      position: relative;
+    }
+
+    .girl {
+      background: #ffb6c1;
+      animation: sway 2s infinite ease-in-out;
+    }
+
+    .boy {
+      background: #add8e6;
+    }
+
+    .name {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #555;
+    }
+
+    .rose {
+      width: 20px;
+      height: 20px;
+      background: red;
+      border-radius: 50%;
+      position: absolute;
+      right: -15px;
+      top: 80px;
+    }
+
+    .stem {
+      width: 4px;
+      height: 40px;
+      background: green;
+      position: absolute;
+      top: 20px;
+      left: 8px;
+    }
+
+    .heart {
+      position: absolute;
+      width: 15px;
+      height: 15px;
+      background: red;
+      transform: rotate(45deg);
+      animation: float 3s infinite ease-in-out;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: '';
+      width: 15px;
+      height: 15px;
+      background: red;
+      border-radius: 50%;
+      position: absolute;
+    }
+
+    .heart::before {
+      top: -8px;
+      left: 0;
+    }
+
+    .heart::after {
+      left: -8px;
+      top: 0;
+    }
+
+    @keyframes float {
+      0% {
+        opacity: 0;
+        transform: translateX(0) translateY(0) rotate(45deg);
+      }
+      50% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateX(160px) translateY(-80px) rotate(45deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes sway {
+      0% { transform: rotate(-2deg); }
+      50% { transform: rotate(2deg); }
+      100% { transform: rotate(-2deg); }
+    }
+
+    .message {
+      margin-top: 25px;
+      color: #444;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="scene">
+  <h1>Hey handsome 🌹</h1>
+  <h2>Happy first Rose Day and flower for my man</h2>
+
+  <div class="characters">
+    <div class="girl">
+      <div class="rose">
+        <div class="stem"></div>
+      </div>
+      <div class="name">Kunju</div>
+    </div>
+
+    <div class="boy">
+      <div class="name">Tushar</div>
+    </div>
+
+    <!-- Hearts -->
+    <div class="heart" style="top:110px; left:140px; animation-delay:0s;"></div>
+    <div class="heart" style="top:130px; left:140px; animation-delay:1s;"></div>
+    <div class="heart" style="top:150px; left:140px; animation-delay:2s;"></div>
+  </div>
+
+  <div class="message">
+    I love you ❤️❤️
+  </div>
+</div>
+
+</body>
+</html>
